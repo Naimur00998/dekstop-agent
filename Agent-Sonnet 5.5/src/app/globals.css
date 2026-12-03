@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf9f5;
+  --panel: #f3f1ea;
+  --ink: #2b2a27;
+  --muted: #7a776e;
+  --line: #e4e1d6;
+  --accent: #c15f3c;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: #d6d2c4;
+  border-radius: 8px;
+}
